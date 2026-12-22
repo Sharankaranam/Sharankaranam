@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Sai Sharan Karanam. A chart of three overlapping fuzzy sets: energized, drained and exhausted.">
+<style>
+.s{font-family:Georgia,'Times New Roman',serif} .m{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2.5;stroke-dasharray:1400;animation:d 1.8s ease-out both}
+.f{animation:i 1.2s .9s ease-out both}
+.k{animation:g 3.2s 1s cubic-bezier(.3,.1,.2,1) both}
+@keyframes d{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+@keyframes i{from{opacity:0}}
+@keyframes g{from{transform:translateX(-560px)}}
+@media (prefers-reduced-motion:reduce){.l,.f,.k{animation:none}}
+</style>
+<rect width="1200" height="520" fill="#f3eee3"/>
+<text class="s" x="56" y="128" font-size="98" letter-spacing="-2.5" fill="#1d1b18">Sai Sharan Karanam</text>
+<text class="s" x="60" y="182" font-size="33" font-style="italic" fill="#6b655b">I like programs that admit when they're not sure.</text>
+<path class="f" fill="#1d1b18" fill-opacity="0.13" fill-rule="evenodd" d="M0 262 L0 262 L360 262 L600 452 L600 452 L0 452Z M0 262 L0 262 L240 262 L480 452 L480 452 L0 452Z"/>
+<path class="l" stroke="#1d1b18" d="M0 262 L0 262 L360 262 L600 452"/><path class="l" stroke="#1d1b18" stroke-opacity=".55" d="M0 262 L0 262 L240 262 L480 452"/>
+<path class="f" fill="#c8391f" fill-opacity="0.3" fill-rule="evenodd" d="M360 452 L540 262 L660 262 L840 452 L840 452 L360 452Z M480 452 L600 262 L600 262 L720 452 L720 452 L480 452Z"/>
+<path class="l" stroke="#c8391f" d="M360 452 L540 262 L660 262 L840 452"/><path class="l" stroke="#c8391f" stroke-opacity=".55" d="M480 452 L600 262 L600 262 L720 452"/>
+<path class="f" fill="#1d1b18" fill-opacity="0.13" fill-rule="evenodd" d="M660 452 L900 262 L1200 262 L1200 262 L1200 452 L660 452Z M780 452 L1020 262 L1200 262 L1200 262 L1200 452 L780 452Z"/>
+<path class="l" stroke="#1d1b18" d="M660 452 L900 262 L1200 262 L1200 262"/><path class="l" stroke="#1d1b18" stroke-opacity=".55" d="M780 452 L1020 262 L1200 262 L1200 262"/>
+<path d="M0 452H1200" stroke="#1d1b18" stroke-width="2.5"/>
+<text class="m" x="56" y="496" font-size="27" text-anchor="start" fill="#1d1b18">energized</text>
+<text class="m" x="600" y="496" font-size="27" text-anchor="middle" fill="#c8391f">drained</text>
+<text class="m" x="1144" y="496" font-size="27" text-anchor="end" fill="#1d1b18">exhausted</text>
+<g class="k"><path d="M792 236V452" stroke="#1d1b18" stroke-width="2.5"/><circle cx="792" cy="452" r="8" fill="#1d1b18"/><text class="s" x="806" y="246" font-size="28" font-style="italic" fill="#1d1b18">me, exam week</text></g>
+</svg>

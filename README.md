@@ -1,34 +1,31 @@
-# Hi, I'm Sai Sharan Karanam 👋
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img width="100%" src="header-light.svg" alt="Sai Sharan Karanam. I like programs that admit when they're not sure.">
+</picture>
+</p>
 
-I'm a Master's student in Computer Science at the University of Neuchâtel, Switzerland. I build AI systems that can explain their decisions, mostly with fuzzy logic and language models.
+I'm doing my master's in computer science at the University of Neuchâtel, after a BTech at Kalasalingam in India. Most of what I build ends up circling the same question: can the program tell you *why* it said that?
 
-🔭 **Looking for:** [internship / full-time job / thesis] in AI and machine learning
+The chart is real, by the way. It's how the load manager below decides if you're energized, drained or exhausted. The shaded bits are where it isn't sure.
 
-## Featured projects
+### [CiteRight](https://github.com/Sharankaranam/CiteRight-MSGAI-HS2026)
 
-**[Swiss Dynamic Tariff Scheduler](https://github.com/Sharankaranam/Urban_Computing-2026)**
-Decides when to run an EV charger, heat pump or laundry, based on electricity prices and grid load. Team project.
-`Python` `FastAPI` `Fuzzy logic`
+Small language models are very good at citing papers that don't say what they claim. CiteRight checks each cited sentence against its source and throws out the ones that don't hold up. Sometimes nothing survives, and then it just says "Not enough evidence." Built with a team for a generative AI course.
 
-**[CiteRight](https://github.com/Sharankaranam/CiteRight-MSGAI-HS2026)**
-Answers questions about scientific papers, then removes any sentence its cited source doesn't support. Team project; I worked on [your part].
-`Python` `RAG` `Qwen2.5` `LoRA`
+### [Swiss tariff scheduler](https://github.com/Sharankaranam/Urban_Computing-2026)
 
-**[Behavioral Load Manager](https://github.com/Sharankaranam/Computing-with-Words-CWW-Behavioral-Load-Manager)**
-Turns descriptions like "I feel drained" into workload suggestions to help prevent burnout.
-`Python` `FastAPI` `Next.js` `TypeScript`
+If electricity costs something different every 15 minutes, when do you charge the car? This works it out for the car, the heat pump and the laundry, without tripping the breaker. Also a team project.
 
-## Tools I use
+### [Load manager](https://github.com/Sharankaranam/Computing-with-Words-CWW-Behavioral-Load-Manager)
 
-**Languages:** Python, TypeScript, JavaScript, SQL
-**AI and data:** scikit-learn, TensorFlow, OpenCV, pandas, NumPy
-**Web:** FastAPI, Flask, React, Next.js, Streamlit
+"Rate your stress from 1 to 10" is a strange thing to ask a person. Here you use words like *drained* or *pressured*, and it does the maths on what those words might mean before telling you to take something off your plate.
 
-## Education
+### Elsewhere
 
-- **MSc Computer Science**, University of Neuchâtel, Switzerland
-- **BTech**, Kalasalingam Academy of Research and Education, India
+I'm on [LinkedIn](https://www.linkedin.com/in/sharankaranam), or [email me](mailto:karanamsaisharan@gmail.com). If I'm slow to reply I'm probably in a ranked match.
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/sharankaranam) · [Email](mailto:karanamsaisharan@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Sharankaranam&amp;hide=issues,contribs&amp;hide_rank=true&amp;hide_title=true&amp;hide_border=true&amp;disable_animations=true&amp;bg_color=00000000&amp;text_color=a39b8c">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sharankaranam&amp;hide=issues,contribs&amp;hide_rank=true&amp;hide_title=true&amp;hide_border=true&amp;disable_animations=true&amp;bg_color=00000000&amp;text_color=6b655b" alt="Live GitHub stats: stars, commits and pull requests">
+</picture>
